@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niraj Shah | Student Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body id="top">
+    <header>
+      <h1>Niraj Shah</h1>
+      <p>Computer Engineering Student | Web Developer | Tech Enthusiast</p>
+
+      <nav>
+        <a href="#about">About</a> | <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+
+        <img src="pic.jpeg" alt="Niraj Shah Profile Photo" width="150" />
+
+        <p>
+          Hello! I am Niraj Shah, a Computer Engineering student at Advanced
+          College of Engineering and Management (ACEM). I am passionate about
+          technology, programming and building innovative solutions.
+        </p>
+
+        <p>
+          I enjoy exploring new technologies, developing projects and improving
+          my technical skills. I am currently learning Web Development and
+          exploring the fields of Artificial Intelligence and Machine Learning.
+        </p>
+
+        <h3>Technical Skills</h3>
+
+        <ul>
+          <li>C Programming</li>
+          <li>C++ Programming</li>
+          <li>Python</li>
+          <li>HTML and CSS (Learning)</li>
+          <li>Basic Problem Solving</li>
+        </ul>
+
+        <h3>My Projects</h3>
+
+        <article>
+          <h4>Library Management System</h4>
+          <p>
+            A C++ based project developed to manage library records and book
+            information using file handling.
+          </p>
+        </article>
+
+        <article>
+          <h4>Space Shooter Game</h4>
+          <p>
+            A 2D game developed using Python and Pygame, featuring graphical
+            elements and keyboard controls.
+          </p>
+        </article>
+
+        <h3>Activities and Experience</h3>
+
+        <p>
+          I am a core member of PACE (Project Association for Computer and
+          Electronics) at ACEM.
+        </p>
+
+        <ul>
+          <li>Participated in organizing technical events and hackathons.</li>
+          <li>Worked with the team on ProtoBytes Hackathon 2.0.</li>
+          <li>Involved in robotics and technical activities.</li>
+          <li>
+            Interested in beginner innovation programs and project development.
+          </li>
+        </ul>
+
+        <h3>Training and Certification</h3>
+
+        <p>Robotics and Electronics Vocational Training - Don Bosco Nepal.</p>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education">
+        <h2>Education</h2>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Institution</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Bachelor in Computer Engineering</td>
+              <td>Advanced College of Engineering and Management</td>
+              <td>2081 - Present</td>
+            </tr>
+
+            <tr>
+              <td>+2 Science</td>
+              <td>D.A.V College</td>
+              <td>2022-2024</td>
+            </tr>
+
+            <tr>
+              <td>SEE</td>
+              <td>D.A.V Sushil Kedia Vishwa Bharati School</td>
+              <td>2012-2022</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Academic Achievements</h3>
+      </section>
+
+      <!-- Interests Section -->
+      <section id="interests">
+        <h2>Interests and Goals</h2>
+
+        <h3>Technical Interests</h3>
+
+        <ul>
+          <li>Artificial Intelligence and Machine Learning</li>
+          <li>Web Development</li>
+          <li>Software Engineering</li>
+          <li>Computer Networking</li>
+          <li>Robotics and Electronics</li>
+        </ul>
+
+        <h3>My Hobbies</h3>
+
+        <ul>
+          <li>Programming and coding</li>
+          <li>Playing video games</li>
+          <li>Exploring new technologies</li>
+          <li>Learning new skills</li>
+        </ul>
+
+        <h3>My Goals This Semester</h3>
+
+        <ol>
+          <li>Improve my HTML and CSS skills.</li>
+          <li>Complete academic and personal projects.</li>
+          <li>Build a strong foundation in Artificial Intelligence.</li>
+        </ol>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+          Feel free to contact me for technical discussions, collaboration and
+          project opportunities.
+        </p>
+
+        <form action="#" method="post">
+          <label for="cname">Full Name:</label>
+          <input type="text" id="cname" name="name" required />
+
+          <br /><br />
+
+          <label for="cemail">Email:</label>
+          <input type="email" id="cemail" name="email" required />
+
+          <br /><br />
+
+          <label for="phone">Phone (10 digits):</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            required
+          />
+
+          <br /><br />
+
+          <fieldset>
+            <legend>Gender</legend>
+
+            <input type="radio" id="male" name="gender" value="Male" />
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female" />
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other" />
+            <label for="other">Other</label>
+          </fieldset>
+
+          <br />
+
+          <label for="program">Program:</label>
+
+          <select id="program" name="program" required>
+            <option value="">-- Select --</option>
+            <option value="Computer Engineering">Computer Engineering</option>
+            <option value="Civil Engineering">Civil Engineering</option>
+            <option value="Electronics Engineering">
+              Electronics Engineering
+            </option>
+          </select>
+
+          <br /><br />
+
+          <fieldset>
+            <legend>Interests</legend>
+
+            <input
+              type="checkbox"
+              id="web"
+              name="interests"
+              value="Web Development"
+            />
+            <label for="web">Web Development</label>
+
+            <input type="checkbox" id="ai" name="interests" value="AI" />
+            <label for="ai">AI</label>
+
+            <input
+              type="checkbox"
+              id="network"
+              name="interests"
+              value="Networks"
+            />
+            <label for="network">Networks</label>
+          </fieldset>
+
+          <br />
+
+          <label for="cmsg">Message:</label>
+          <br />
+
+          <textarea id="cmsg" name="message" rows="4" cols="30"></textarea>
+
+          <br /><br />
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Niraj Shah. All Rights Reserved.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
